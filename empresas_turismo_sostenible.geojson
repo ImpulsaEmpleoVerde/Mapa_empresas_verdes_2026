@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "name": "Turismo sostenible",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8680227,
+          42.3325771
+        ]
+      },
+      "properties": {
+        "NOMBRE": "SUSTINEA",
+        "WEB": "https://sustinea.org/",
+        "DESCRIPCIÓN": "Sustinea es una entidad de ámbito estatal para el desenvolvimiento sostenible como alternativa a la degradación natural o las necesidades locales. ",
+        "SECTOR": "Turismo sostenible",
+        "PAIS": "",
+        "PROVINCIA": "Ourense",
+        "LOCALIDAD": "Ourense",
+        "DIRECCIÓN": "Rúa Aturuxo, 1 (esquina, Rúa Carriarico) 32002",
+        "GEO_1": "Spain Ourense Ourense Rúa Aturuxo, 1 (esquina, Rúa Carriarico) 32002",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://sustinea.org/contacto/",
+        "LINKEDIN": "https://www.linkedin.com/company/accsustinea/about/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Turismo sostenible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8598433,
+          42.338742
+        ]
+      },
+      "properties": {
+        "NOMBRE": "XEITURA",
+        "WEB": "https://www.xeitura.com/",
+        "DESCRIPCIÓN": "Elaboración de Plans de Xestión Ambiental.\nAvaliación ambiental e implantación de sistemas ISO.\nSeguimento ambiental de obras e proxectos.\nEducación e interpretación ambiental.",
+        "SECTOR": "Turismo sostenible",
+        "PAIS": "",
+        "PROVINCIA": "Ourense",
+        "LOCALIDAD": "Ourense",
+        "DIRECCIÓN": "Rúa Emilia Pardo Bazán, Est. Autobuses Oficinas s/n ",
+        "GEO_1": "Spain Ourense Ourense Rúa Emilia Pardo Bazán, Est. Autobuses Oficinas s/n ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "contacto@xeitura.com",
+        "LINKEDIN": "https://www.linkedin.com/company/xeitura-xesti-n-integral-do-patrimonio-cultural/posts/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Turismo sostenible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.7280197,
+          42.241649
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Piratas de Nabia (Naviera Illa de Ons S.L.)",
+        "WEB": "https://www.piratasdenabia.com",
+        "DESCRIPCIÓN": "Naviera que transporta pasajeros desde 1998 y forma parte del Grupo Acuña Ons. Organiza excursiones a las islas Cíes, Ons, San Simón y Sálvora, y tiene una política de gestión de calidad y ambiental.",
+        "SECTOR": "Turismo sostenible",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Vigo",
+        "DIRECCIÓN": "Estación Marítima de Vigo, c/ Cánovas del Castillo s/n, 36202",
+        "GEO_1": "Spain Pontevedra Vigo Estación Marítima de Vigo, c/ Cánovas del Castillo s/n, 36202",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.piratasdenabia.com/empresa/bolsa-de-empleo/",
+        "LINKEDIN": "no tiene??",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Turismo sostenible"
+      }
+    }
+  ]
+}

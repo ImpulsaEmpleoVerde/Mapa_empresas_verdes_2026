@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gestión del agua",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8499406,
+          43.3598136
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Cogersa",
+        "WEB": "https://cogersa.es/",
+        "DESCRIPCIÓN": "Entidad supramunicipal integrada por los 78 municipios asturianos y el Gobierno del Principado",
+        "SECTOR": "Gestión del agua",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Asturias",
+        "LOCALIDAD": "Oviedo",
+        "DIRECCIÓN": "C/ Marqués de Santa Cruz 12",
+        "GEO_1": "Spain Asturias Oviedo C/ Marqués de Santa Cruz 12",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://cogersa.es/empleo/",
+        "LINKEDIN": "https://es.linkedin.com/company/tecnovasol-energia-solar-slu/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Gestión  del agua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.707693,
+          41.672017
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Imesa",
+        "WEB": "https://www.imesa.es/",
+        "DESCRIPCIÓN": "Fabricación, suministro, mantenimiento y reparación de equipos hidromecánicos para centrales hidroeléctricas",
+        "SECTOR": "Gestión del agua",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Burgos",
+        "LOCALIDAD": "Aranda de Duero",
+        "DIRECCIÓN": "Pol. Ind. Allendeduero C/Valladolid s/n",
+        "GEO_1": "Spain Burgos Aranda de Duero Pol. Ind. Allendeduero C/Valladolid s/n",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/tecnovasol-energia-solar-slu/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Gestión del agua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0910078,
+          41.6031855
+        ]
+      },
+      "properties": {
+        "NOMBRE": "CH QUÍMICA",
+        "WEB": "https://chquimica.com/fabricante-de-productos-quimicos-industriales/",
+        "DESCRIPCIÓN": "CH Química es un fabricante de productos químicos industriales con más de 30 años de experiencia. Desde 1994 desarrollamos y fabricamos productos para la limpieza, el mantenimiento y el tratamiento de agua de la industria, la hostelería, la automoción, la climatización y el comercio.",
+        "SECTOR": "Gestión del agua",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Barcelona",
+        "LOCALIDAD": " Castellar del Vallès",
+        "DIRECCIÓN": "Calle Olot, 14-18 Pol. Ind. Pla de la Bruguera ",
+        "GEO_1": "Spain Barcelona  Castellar del Vallès Calle Olot, 14-18 Pol. Ind. Pla de la Bruguera ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión  del agua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.7184947,
+          42.2319302
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Aqualia (oficina central de Galicia)",
+        "WEB": "https://www.aqualia.com",
+        "DESCRIPCIÓN": "Empresa del grupo FCC que gestiona el ciclo integral del agua. Presta el servicio de agua y saneamiento de Vigo. Su oficina de Vigo es la sede regional de Galicia, con atención presencial al ciudadano y control de la red con big data.",
+        "SECTOR": "Gestión del agua",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Vigo",
+        "DIRECCIÓN": "Rúa Venezuela, 48",
+        "GEO_1": "Spain Pontevedra Vigo Rúa Venezuela, 48",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "publica en Infojobs",
+        "LINKEDIN": "¿?",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Gestión  del agua"
+      }
+    }
+  ]
+}

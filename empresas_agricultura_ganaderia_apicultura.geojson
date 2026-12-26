@@ -1,0 +1,168 @@
+{
+  "type": "FeatureCollection",
+  "name": "Agricultura, ganadería, apicultura",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7928421,
+          37.9394807
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Geolit",
+        "WEB": "https://geolit.es/",
+        "DESCRIPCIÓN": "Innovación agroindustrial sostenible",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Jaén",
+        "LOCALIDAD": "Mengíbar",
+        "DIRECCIÓN": "Calle Sierra Morena, manzana 11",
+        "GEO_1": "Spain Jaén Mengíbar Calle Sierra Morena, manzana 11",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/alter-enersun-sa/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Agricultura, ganaderia, apicultura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8247119,
+          41.9832846
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Green in Blue",
+        "WEB": "https://greeninblue.es/",
+        "DESCRIPCIÓN": "Cultivos hidropónicos",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Girona",
+        "LOCALIDAD": "Villassar de Mar",
+        "DIRECCIÓN": "Cases del Camp, 10",
+        "GEO_1": "Spain Girona Villassar de Mar Cases del Camp, 10",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/anthesis-consulting-group/home/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Agricultura, ganaderia, apicultura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0888526,
+          41.5251965
+        ]
+      },
+      "properties": {
+        "NOMBRE": "L'Olivera",
+        "WEB": "https://olivera.org/es/",
+        "DESCRIPCIÓN": "Empresa de inserción de agroecología",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Lleida",
+        "LOCALIDAD": "Vallbona de les Monges",
+        "DIRECCIÓN": "La Plana, s/n",
+        "GEO_1": "Spain Lleida Vallbona de les Monges La Plana, s/n",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/applus/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Agricultura, ganaderia, apicultura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1196636,
+          40.9463599
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Octaviano Palomo",
+        "WEB": "https://opalomo.com/",
+        "DESCRIPCIÓN": "Empresa de comercialización de cereales para la alimentación de personas y animales",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Segovia",
+        "LOCALIDAD": "Segovia",
+        "DIRECCIÓN": "Avenida del Acueducto, 20",
+        "GEO_1": "Spain Segovia Segovia Avenida del Acueducto, 20",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/atersa-grupo-elecnor",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Agricultura, ganaderia, apicultura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6281213,
+          42.1594421
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Syngenta",
+        "WEB": "https://www.syngenta.es/",
+        "DESCRIPCIÓN": "Planta de agroquímicos y semillas sostenibles. Impulsa agricultura sostenible e innovación genética",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "O Porriño",
+        "DIRECCIÓN": "Lugar a Relva",
+        "GEO_1": "Spain Pontevedra O Porriño Lugar a Relva",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.syngenta.es/trabaja-en-syngenta",
+        "LINKEDIN": "https://www.linkedin.com/company/avalon-renovables?originalSubdomain=es",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Agricultura, ganaderia, apicultura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7359776,
+          41.622127
+        ]
+      },
+      "properties": {
+        "NOMBRE": "FORESA, FORESTACION Y REPOBLACION SA",
+        "WEB": "https://foresa.net/",
+        "DESCRIPCIÓN": "dedicada a servicios y trabajos forestales, ingeniería rural y biomasa, siendo productores de astilla de madera virgen.",
+        "SECTOR": "Agricultura, ganadería, apicultura",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Valladolid",
+        "LOCALIDAD": "Valladolid",
+        "DIRECCIÓN": "Av. de el Nte. de Castilla, 36",
+        "GEO_1": "Spain Valladolid Valladolid Av. de el Nte. de Castilla, 36",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "foresa@foresa.net",
+        "LINKEDIN": "https://www.linkedin.com/company/barcelona-energia/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Agricultura, ganadería, apicultura"
+      }
+    }
+  ]
+}

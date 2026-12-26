@@ -1,0 +1,303 @@
+{
+  "type": "FeatureCollection",
+  "name": "Otros sectores",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.91505,
+          39.7164103
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Grupo Camper",
+        "WEB": "https://www.camper.com/es_ES",
+        "DESCRIPCIÓN": "Calzado Sostenible",
+        "SECTOR": "Otros sectores",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Illes Balears",
+        "LOCALIDAD": "Inca",
+        "DIRECCIÓN": "Polígono Industrial de Inca",
+        "GEO_1": "Spain Illes Balears Inca Polígono Industrial de Inca",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.camper.com/es_ES/company/trabaja-con-nosotros",
+        "LINKEDIN": "https://www.linkedin.com/company/ecoavantis/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Otros sectores"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1078877,
+          38.6884458
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Hydnum Steel",
+        "WEB": "https://hydnumsteel.com/es/",
+        "DESCRIPCIÓN": "Primera siderúrgica de acero verde de la Península Ibérica",
+        "SECTOR": "Otros sectores",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ciudad Real",
+        "LOCALIDAD": "Puertollano ",
+        "DIRECCIÓN": "",
+        "GEO_1": "Spain Ciudad Real Puertollano  ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/acteco/?originalSubdomain=es",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Otros sectores"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7837715,
+          37.8871812
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ecoavantis",
+        "WEB": "https://ecoavantis.com/",
+        "DESCRIPCIÓN": "Una agencia enfocada en comunicar sostenibilidad con formatos innovadores, interactivos y visuales, gracias a un equipo de profesionales especializado en ESG, creatividad, datos, diseño, tecnología, comunicación.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cordoba",
+        "LOCALIDAD": "Cordoba",
+        "DIRECCIÓN": "Avenida Ronda de los Tejares, 34, Blq. 4, 5-3, Centro",
+        "GEO_1": "Spain Cordoba Cordoba Avenida Ronda de los Tejares, 34, Blq. 4, 5-3, Centro",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://ecoavantis.com/talento/",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6169823,
+          40.4418566
+        ]
+      },
+      "properties": {
+        "NOMBRE": "PreZero",
+        "WEB": "https://prezero.com/es",
+        "DESCRIPCIÓN": "Prezero es una empresa enfocada en reducir el consumo de recursos naturales y minimizar la generación de residuos. ",
+        "SECTOR": "Otros sectores",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Calle Dédalo, 2",
+        "GEO_1": "Spain Madrid Madrid Calle Dédalo, 2",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://prezero.com/es/personas",
+        "LINKEDIN": "https://www.linkedin.com/company/greenpeace-espana/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6716593,
+          40.5066517
+        ]
+      },
+      "properties": {
+        "NOMBRE": "FCC medio ambiente",
+        "WEB": "https://www.fccma.com",
+        "DESCRIPCIÓN": "FCC Medio Ambiente lleva a cabo la prestación de servicios municipales y gestión integral de residuos y sirve a más de 39 millones de personas en 3.900 municipios de España, Portugal y Francia.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Av. Camino de Santiago, 40 28050",
+        "GEO_1": "Spain Madrid Madrid Av. Camino de Santiago, 40 28050",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.fccma.com/personas/unete",
+        "LINKEDIN": "https://www.linkedin.com/company/fcc-ambito/life/?lipi=urn%3Ali%3Apage%3Ad_flagship3_nlsearch_srp_jobs%3BGjIzA%2FDaRsWRgbMwZ1AqSA%3D%3D",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.265746,
+          42.7927285
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Fundación Santa María la Real",
+        "WEB": "https://santamarialareal.org/trabaja-con-nosotros/",
+        "DESCRIPCIÓN": "Referente internacional en la generación de proyectos de innovación social que transforman los territorios, ponen a las personas en el centro y generan un impacto sostenible y ético.\n\n",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Palencia",
+        "LOCALIDAD": " Aguilar de Campoo",
+        "DIRECCIÓN": "Avda. Ronda, 1-3 34800",
+        "GEO_1": "Spain Palencia  Aguilar de Campoo Avda. Ronda, 1-3 34800",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://santamarialareal.org/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/fundaci-n-santa-mar-a-la-real/posts/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7129899,
+          40.4094432
+        ]
+      },
+      "properties": {
+        "NOMBRE": "WWF",
+        "WEB": "https://www.wwf.es/",
+        "DESCRIPCIÓN": "Somos la mayor organización independiente dedicada a la defensa de la naturaleza y el medio ambiente. Nuestra visión es tan simple como ambiciosa: crear un mundo donde la naturaleza y las personas vivan en armonía.\n\nCon el apoyo de más de 5 millones de personas socias en todo el mundo trabajamos en más de 100 países. Cada año realizamos cientos de proyectos en terreno aplicando el conocimiento científico. Trabajamos también para movilizar a gobiernos, empresas y a la sociedad para frenar la pérdida de biodiversidad y luchar contra la emergencia climática.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Gran Vía de San Francisco, 8 28005 ",
+        "GEO_1": "Spain Madrid Madrid Gran Vía de San Francisco, 8 28005 ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.wwf.es/somos/trabaja_en_wwf/",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.9337946,
+          37.6726446
+        ]
+      },
+      "properties": {
+        "NOMBRE": "AMBITECO ",
+        "WEB": "https://www.ambiteco.es",
+        "DESCRIPCIÓN": "GESTIÓN DE RESIDUOS",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "SEVILLA",
+        "DIRECCIÓN": "La Carlota, Córdoba / Pol. Ind. La Luisiana",
+        "GEO_1": "Spain Pontevedra SEVILLA La Carlota, Córdoba / Pol. Ind. La Luisiana",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "info@ambiteco.es",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5589451,
+          42.8735057
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Viratec",
+        "WEB": "https://viratec.gal/",
+        "DESCRIPCIÓN": "Es una asociación sectorial que acoge a entidades de múltiples áreas que tienen como objetivo común el impulso de la sostenibilidad ambiental y la economía circular.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Lugo",
+        "LOCALIDAD": "Santiago de Compostela y toda Galicia",
+        "DIRECCIÓN": "Rúa Lope Gómez de Marzoa, s/n Edificio FEUGA – Campus Vida 15705",
+        "GEO_1": "Spain Lugo Santiago de Compostela y toda Galicia Rúa Lope Gómez de Marzoa, s/n Edificio FEUGA – Campus Vida 15705",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9973223,
+          38.8955492
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Geo2",
+        "WEB": "https://geo2.eu",
+        "DESCRIPCIÓN": "GEO2 nace el 22 de septiembre de 2009 de la mano de tres miembros de la Asociación Geográfica (www.asociaciongeografica.com), con un objetivo claro: acercar a las personas —especialmente a los jóvenes— a la naturaleza, el deporte y la aventura desde una perspectiva educativa, saludable y responsable.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": "Calle Nevero Doce, 15 Oficina 5",
+        "GEO_1": "Spain Badajoz Badajoz Calle Nevero Doce, 15 Oficina 5",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://geo2.eu/contacto/",
+        "LINKEDIN": "https://uk.linkedin.com/company/geo2-intelligent-ground-solutions",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9754628,
+          38.8785293
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Aupex,proyecto en verde",
+        "WEB": "https://emverde.aupex.org/",
+        "DESCRIPCIÓN": "Una iniciativa cofinanciada por el FSE+ a través del Programa Empleaverde+ de la Fundación Biodiversidad del Ministerio para la Transición Ecológica y el Reto Demográfico. Proyecto ejecutado por AUPEX con la colaboración de la Diputación Provincial de Cáceres y la Diputación Provincial de Badajoz.Desarrollo comunitario, formación para el empleo verde y dinamización sociocultural y territorial.",
+        "SECTOR": "Otros sectores",
+        "PAIS": "",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": "Calle Vasco Núñez, 31 Bajo, 06001",
+        "GEO_1": "Spain Badajoz Badajoz Calle Vasco Núñez, 31 Bajo, 06001",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.aupex.org/contactanos    924 20 71 09.",
+        "LINKEDIN": "https://es.linkedin.com/school/aupex/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Otros sectores "
+      }
+    }
+  ]
+}

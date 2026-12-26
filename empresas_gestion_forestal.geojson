@@ -1,0 +1,168 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gestión forestal",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6471115,
+          43.5281081
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Bosquia",
+        "WEB": "https://bosquia.com/",
+        "DESCRIPCIÓN": "Impulso de iniciativas sostenibles centradas en la reforestación, el teambuilding ecológico y la compensación de la huella de carbono",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Asturias",
+        "LOCALIDAD": "Gijón",
+        "DIRECCIÓN": "Calle del Periodista Paco Ignacio Taibo Lavilla, 15",
+        "GEO_1": "Spain Asturias Gijón Calle del Periodista Paco Ignacio Taibo Lavilla, 15",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://bosquia.com/trabaja-con-nosotros/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4638698,
+          42.4597321
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Garnica",
+        "WEB": "https://www.garnica.one/",
+        "DESCRIPCIÓN": "Industria del contrachapado. Motor de cambio en la transición hacia materias primas locales y sostenibles frente a la importación de maderas tropicales",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "La Rioja",
+        "LOCALIDAD": "Logroño",
+        "DIRECCIÓN": "Parque San Miguel, 10",
+        "GEO_1": "Spain La Rioja Logroño Parque San Miguel, 10",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://career2.successfactors.eu/career?company=grupogarni",
+        "LINKEDIN": "https://www.linkedin.com/company/textil-santanderina-s-a-/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.9474281,
+          36.7903297
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Malagueña forestal",
+        "WEB": "https://malaguenaforestal.com/",
+        "DESCRIPCIÓN": "Obras agroambientales, forestales, ornamentación y construcción en madera",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Málaga",
+        "LOCALIDAD": "El Burgo",
+        "DIRECCIÓN": "Calle del Real Comandante Benítez, 19",
+        "GEO_1": "Spain Málaga El Burgo Calle del Real Comandante Benítez, 19",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/grupo-tragsa/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6472942,
+          40.0585544
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Natac Group",
+        "WEB": "https://natacgroup.com/",
+        "DESCRIPCIÓN": "Producción de extractos vegetales sostenibles con beneficios probados para la salud",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cáceres",
+        "LOCALIDAD": "Hervás",
+        "DIRECCIÓN": "Polígono industrial La Cañada, s/n",
+        "GEO_1": "Spain Cáceres Hervás Polígono industrial La Cañada, s/n",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://natacgroup.com/es/unete-a-natac/",
+        "LINKEDIN": "https://www.linkedin.com/company/umbrellasolarinvestment/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5563986,
+          43.0071361
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Asociación del Sector Forestal Galego",
+        "WEB": "https://asefoga.org",
+        "DESCRIPCIÓN": "Asociación profesional de libre afiliación sin ánimo de lucro en Santiago de Compostela, formada por pequeños propietarios forestales, comunidades de bosques comunales, profesionales de la industria de la madera, técnicos y otros.\nPromueve el desarrollo del sector forestal y defiende los intereses de los propietarios forestales, colaborando en la consecución de una cultura forestal en la sociedad gallega coherente con la importancia estratégica del bosque y del sector forestal",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "",
+        "PROVINCIA": "Lugo",
+        "LOCALIDAD": "En toda Galicia y Comunidades Autónomas",
+        "DIRECCIÓN": "Calle Doutor Maceira, planta baja 13. 15706",
+        "GEO_1": "Spain Lugo En toda Galicia y Comunidades Autónomas Calle Doutor Maceira, planta baja 13. 15706",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6759041,
+          42.4108321
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ence – Biofactoría de Pontevedra",
+        "WEB": "https://ence.es",
+        "DESCRIPCIÓN": "Produce celulosa sin cloro y energía renovable a partir de biomasa forestal. Es una de las dos fábricas de Europa que hacen celulosa de eucalipto totalmente libre de cloro. La Confederación de Empresarios de Pontevedra le dio el premio Empresa Sostenible 2024.",
+        "SECTOR": "Gestión forestal",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Pontevedra",
+        "DIRECCIÓN": "Marisma de Lourizán s/n, 36153",
+        "GEO_1": "Spain Pontevedra Pontevedra Marisma de Lourizán s/n, 36153",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://ence.es/en/work-with-us/",
+        "LINKEDIN": "https://www.linkedin.com/company/678782",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Gestión forestal"
+      }
+    }
+  ]
+}

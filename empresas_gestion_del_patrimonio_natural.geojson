@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gestión del patrimonio natural",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8179075,
+          40.351464
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ecoacsa",
+        "WEB": "www.ecoaacsa.com",
+        "DESCRIPCIÓN": "Desarrollo de mecanismos de mercado que fomenten la conservación de la naturaleza, integración de la biodiversidad los procesos empresariales, evaluaciones de capital natural, contabilidad del capital natural, formación en capital natural y biodiversidad y divulgación y sensibilización sobre la importancia de la biodiversidad y el capital natural",
+        "SECTOR": "Gestión del patrimonio natural",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Alcorcon,Madrid",
+        "DIRECCIÓN": "c/ Porto Cristo n.º 1, Esc. Izq. 9.° B",
+        "GEO_1": "Spain Madrid Alcorcon,Madrid c/ Porto Cristo n.º 1, Esc. Izq. 9.° B",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://ecoacsa.com/en/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/ecoacsa-reserva-de-biodiversidad/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión del patrimonio natural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9771979,
+          37.3497901
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Andanatura",
+        "WEB": "https://andanatura.org/",
+        "DESCRIPCIÓN": "Fundación especializada en desarrollo sostenible, conservación del patrimonio natural y apoyo al medio rural. Trabaja con empresas, emprendedores e instituciones en proyectos de innovación, empleo verde, gestión ambiental, formación y desarrollo territorial sostenible",
+        "SECTOR": "Gestión del patrimonio natural",
+        "PAIS": "",
+        "PROVINCIA": "Sevilla",
+        "LOCALIDAD": "Dos Hermanas",
+        "DIRECCIÓN": "Avenida Reino Unido, 1. Planta 3ª, módulo H.",
+        "GEO_1": "Spain Sevilla Dos Hermanas Avenida Reino Unido, 1. Planta 3ª, módulo H.",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://andanatura.org/empleo/",
+        "LINKEDIN": "https://www.linkedin.com/company/fundaci-n-andanatura/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Gestión del patrimonio natural"
+      }
+    }
+  ]
+}

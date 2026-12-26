@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "Resturación ecológica",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.455022,
+          28.1089619
+        ]
+      },
+      "properties": {
+        "NOMBRE": "FUNDACION FORESTA",
+        "WEB": "https://fundacionforesta.org/?gad_source=1&gad_campaignid=22903269584&gbraid=0AAAABA3b4Mg1aqKpSPcBuWTJymNvEF1TM&gclid=Cj0KCQiAnsvXBhCqARIsAHKgGNYtiK4K6QxvGVSXhh01z2y5YzRPU8b60yJQ92OeFnXWrVhUT0oL_o8aAgNEEALw_wcB",
+        "DESCRIPCIÓN": "Entidad privada sin ánimo de lucro, inscrita en el Registro de Fundaciones Canarias como Fundación Canaria para la Reforestación. Nació en 1998 con un objetivo claro: recuperar, conservar y mantener las masas forestales de Canarias.\n\nReforestamos zonas históricamente deforestadas para frenar el avance de la desertificación y la erosión, y contribuir así a la restauración del valioso patrimonio natural del archipiélago.\n\nSomos una Entidad de Voluntariado y de Custodia del Territorio, acreditada por el Gobierno de Canarias. Trabajamos por la protección del medio natural con la implicación activa de la sociedad canaria.",
+        "SECTOR": "Resturación ecológica",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Las Palmas",
+        "LOCALIDAD": "Las Palmas de Gran Canaria",
+        "DIRECCIÓN": "Calle Atalaya, 45 (planta alta), Polígono Industrial Las Torres",
+        "GEO_1": "Spain Las Palmas Las Palmas de Gran Canaria Calle Atalaya, 45 (planta alta), Polígono Industrial Las Torres",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://fundacionforesta.org/planes-de-empleo/",
+        "LINKEDIN": "https://www.linkedin.com/company/onyx-solar-energy/home/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Resturación ecológica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9789523,
+          38.8755071
+        ]
+      },
+      "properties": {
+        "NOMBRE": "e-Coambiental",
+        "WEB": "https://www.e-coambiental.com/",
+        "DESCRIPCIÓN": "Consultoría ambiental, formación a medida y dinamización de talleres ecológicos.• Ofrecen formación personalizada (cursos y charlas sobre botánica, ecología y medio ambiente) tanto para empresas y administraciones como dinamización de talleres prácticos para jóvenes, adultos y ONG.",
+        "SECTOR": "Resturación ecológica",
+        "PAIS": "",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": "Grupos José Antonio, 6, 3ºB, 06005",
+        "GEO_1": "Spain Badajoz Badajoz Grupos José Antonio, 6, 3ºB, 06005",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.e-coambiental.com/contacto   606017239",
+        "LINKEDIN": "No dispone",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Resturación ecológica"
+      }
+    }
+  ]
+}

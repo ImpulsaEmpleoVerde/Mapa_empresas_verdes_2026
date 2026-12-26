@@ -1,0 +1,1221 @@
+{
+  "type": "FeatureCollection",
+  "name": "Energías renovables",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1245616,
+          42.036173
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ab Energía",
+        "WEB": "https://abenergia.es/",
+        "DESCRIPCIÓN": "Grupo energético dedicado la distribución y generación de energía eléctrica, comercialización de energía eléctrica y gas e instalaciones eléctricas",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Huesca",
+        "LOCALIDAD": "Barbastro",
+        "DIRECCIÓN": "Calle Escuelas Pias, 12",
+        "GEO_1": "Spain Huesca Barbastro Calle Escuelas Pias, 12",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://abenergia.es/trabajar-en-ab-energia",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9718765,
+          38.8753887
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Alter Enersun",
+        "WEB": "https://www.alterenersun.com/",
+        "DESCRIPCIÓN": "Gestión de instalaciones fotovoltaicas sobre cubiertas y suelo",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": "Ronda del Pilar, 5",
+        "GEO_1": "Spain Badajoz Badajoz Ronda del Pilar, 5",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://careers.alterenersun.com/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3654361,
+          39.4212848
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Atersa",
+        "WEB": "https://www.atersa.com/atersa",
+        "DESCRIPCIÓN": "Fabricación de paneles fotovoltaicos",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Valencia/València",
+        "LOCALIDAD": "Valencia",
+        "DIRECCIÓN": "Calle A, 6 Naves D y E Polígono Industrial El Oliveral",
+        "GEO_1": "Spain Valencia/València Valencia Calle A, 6 Naves D y E Polígono Industrial El Oliveral",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.atersa.com/personas",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "RANGE_INTERPOLATED",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9793255,
+          37.3864291
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Avalon Renovables",
+        "WEB": "https://avalonrenovables.com/",
+        "DESCRIPCIÓN": "Compañía especializada en el desarrollo, construcción y operación de proyectos de energías renovables, y soluciones de hidrógeno, amoníaco y metanol verdes, y valorización de residuos",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Sevilla",
+        "LOCALIDAD": "Sevilla",
+        "DIRECCIÓN": "Calle José de la Cámara, 5",
+        "GEO_1": "Spain Sevilla Sevilla Calle José de la Cámara, 5",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://avalonrenovables.com/equipo/?_gl=1*1p00h7f*_up*MQ..*_ga*NjY2NzA1NDYuMTc5NDI0ODU5OA..*_ga_DX9DNPZTPT*czE3OTQyNDg1OTUkbzEkZzAkdDE3OTQyNDg1OTUkajYwJGwwJGgw",
+        "LINKEDIN": "https://www.linkedin.com/company/gestcompost/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2279116,
+          41.4124617
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Barcelona Energia ",
+        "WEB": "https://www.barcelonaenergia.cat/",
+        "DESCRIPCIÓN": "Comercializadora pública que suministra energía 100 % renovable a la ciudad y promueve el autoconsumo ciudadano",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Barcelona",
+        "LOCALIDAD": "Sant Adriá de Besós",
+        "DIRECCIÓN": "Moll de la Ronda Port Forum, Edificio R29",
+        "GEO_1": "Spain Barcelona Sant Adriá de Besós Moll de la Ronda Port Forum, Edificio R29",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/greeninbluebcn/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6641313,
+          42.9104927
+        ]
+      },
+      "properties": {
+        "NOMBRE": "CEGASA ",
+        "WEB": "https://www.cegasa.com/",
+        "DESCRIPCIÓN": "Fabricación de baterías",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Álava",
+        "LOCALIDAD": "Miñano, Vitoria-Gasteiz ",
+        "DIRECCIÓN": "Calle Marie Curie 1 Parque Tecnológico de Álava",
+        "GEO_1": "Spain Álava Miñano, Vitoria-Gasteiz  Calle Marie Curie 1 Parque Tecnológico de Álava",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.cegasa.com/trabaja-con-nosotros",
+        "LINKEDIN": "https://www.linkedin.com/company/greenalia-thegreencompany/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1125755,
+          38.6971843
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Centro Nacional del Hidrógeno Verde",
+        "WEB": "https://www.cnh2.es/",
+        "DESCRIPCIÓN": "Centro de investigación de ámbito nacional, orientado a impulsar la investigación científica y tecnológica de las tecnologías del hidrógeno y pilas de combustible",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ciudad Real",
+        "LOCALIDAD": "Puertollano ",
+        "DIRECCIÓN": "Prolongación Fernando el Santo, s/n",
+        "GEO_1": "Spain Ciudad Real Puertollano  Prolongación Fernando el Santo, s/n",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.cnh2.es/empleo/",
+        "LINKEDIN": "https://www.linkedin.com/company/greeningenergyespana/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.5206065,
+          41.9986724
+        ]
+      },
+      "properties": {
+        "NOMBRE": "CTFC – Centro Tecnológico Forestal de Cataluña",
+        "WEB": "https://www.ctfc.cat/es/",
+        "DESCRIPCIÓN": "Centro de investigación aplicada que trabajan en restauración ecológica, gestión forestal sostenible y transferencia de tecnología",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Lleida",
+        "LOCALIDAD": "Solsona",
+        "DIRECCIÓN": "Crta. de St. Llorenç de Morunys, km 2",
+        "GEO_1": "Spain Lleida Solsona Crta. de St. Llorenç de Morunys, km 2",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.ctfc.cat/es/borsa.php",
+        "LINKEDIN": "https://www.linkedin.com/company/greenvolt-next/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.441748,
+          43.3285651
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ECOMT",
+        "WEB": "https://ecomt.net/",
+        "DESCRIPCIÓN": "Tecnología de la Información (TIC), especializada en Gestión de Instalaciones",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "A Coruña",
+        "LOCALIDAD": "A Coruña",
+        "DIRECCIÓN": "Avenida Terceira, 32",
+        "GEO_1": "Spain A Coruña A Coruña Avenida Terceira, 32",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://empleo.ecomt.net/jobs",
+        "LINKEDIN": "https://www.linkedin.com/company/renovaegrupo/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "RANGE_INTERPOLATED",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.7706788,
+          42.6109991
+        ]
+      },
+      "properties": {
+        "NOMBRE": "EFIGALIA",
+        "WEB": "https://www.efigalia.es/",
+        "DESCRIPCIÓN": "Especializada en instalaciones solares fotovoltaicas e instalaciones térmicas renovables",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Lugo",
+        "LOCALIDAD": "Chantada",
+        "DIRECCIÓN": "PI Os Acivors Parc 14-15",
+        "GEO_1": "Spain Lugo Chantada PI Os Acivors Parc 14-15",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/gruposanjose/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7259018,
+          39.2131243
+        ]
+      },
+      "properties": {
+        "NOMBRE": "EIFAGGE",
+        "WEB": "https://www.eiffageenergiasistemas.com/",
+        "DESCRIPCIÓN": "Diversas áreas de negocio: energías renovables e infraestructuras eléctricas, instalaciones, construcción, entre otras",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Albacete",
+        "LOCALIDAD": "Albacete",
+        "DIRECCIÓN": "Ctra. de Mahora, Km 3,2",
+        "GEO_1": "Spain Albacete Albacete Ctra. de Mahora, Km 3,2",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.eiffageenergiasistemas.com/personas",
+        "LINKEDIN": "https://www.linkedin.com/company/holaluz-com/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7366656,
+          41.6572883
+        ]
+      },
+      "properties": {
+        "NOMBRE": "EnergÉtica Coop.",
+        "WEB": "https://www.energetica.coop/",
+        "DESCRIPCIÓN": "Cooperativa energética de Valladolid",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Valladolid",
+        "LOCALIDAD": "Valladolid",
+        "DIRECCIÓN": "Av. Ramón Pradera, 12, trasera (VLL)",
+        "GEO_1": "Spain Valladolid Valladolid Av. Ramón Pradera, 12, trasera (VLL)",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/hydnum-steel/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5999008,
+          42.0609669
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Enhol ",
+        "WEB": "https://grupoenhol.es/",
+        "DESCRIPCIÓN": "Energía renovable, agricultura y alimentación sostenible",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Navarra",
+        "LOCALIDAD": "Tudela",
+        "DIRECCIÓN": "Calle Frauca 13",
+        "GEO_1": "Spain Navarra Tudela Calle Frauca 13",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://grupoenhol.es/e-team/",
+        "LINKEDIN": "https://www.linkedin.com/in/industrias-metalurgicas-esgueva/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5982404,
+          42.5484559
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Erbi Energá",
+        "WEB": "https://erbienergia.eu/",
+        "DESCRIPCIÓN": "Integración del desarrollo completo de proyectos de energías renovables",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "León",
+        "LOCALIDAD": "Ponferrada",
+        "DIRECCIÓN": "Calle General Gómez Núñez, 2",
+        "GEO_1": "Spain León Ponferrada Calle General Gómez Núñez, 2",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/ingeteam-s-a/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3952168,
+          43.370495
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Greenalia",
+        "WEB": "https://greenalia.es/",
+        "DESCRIPCIÓN": "Productor independiente de energía exclusivamente con tecnologías renovables: viento, sol y biomasa forestal",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "La Coruña",
+        "LOCALIDAD": "A Coruña",
+        "DIRECCIÓN": "Plaza de María Pita, 10",
+        "GEO_1": "Spain La Coruña A Coruña Plaza de María Pita, 10",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://jobs.greenalia.es/",
+        "LINKEDIN": "https://www.linkedin.com/company/ingenieriaaplicada/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6356541,
+          37.1949398
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Greening",
+        "WEB": "https://www.greening-group.com/",
+        "DESCRIPCIÓN": "Spin-off de la Universidad de Granada para impulsar las energías renovables a través de instalaciones de autoconsumo industrial, bombeo de agua con energía solar y proyectos de eficiencia energética",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Granada",
+        "LOCALIDAD": "Granada",
+        "DIRECCIÓN": "Calle Alcayata, 4  Pol. Ind. El Florío",
+        "GEO_1": "Spain Granada Granada Calle Alcayata, 4  Pol. Ind. El Florío",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.greening-group.com/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/invenergy-llc",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.676178,
+          40.4744577
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Greenvolt ",
+        "WEB": "https://next.greenvolt.com/es/",
+        "DESCRIPCIÓN": "Energías renovables, fotovoltaica, especializada en instalaciones sobre cubierta",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Avenida de Burgos, 21",
+        "GEO_1": "Spain Madrid Madrid Avenida de Burgos, 21",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://next.greenvolt.com/es/unete-a-nuestro-equipo/",
+        "LINKEDIN": "https://www.linkedin.com/company/isotrol/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1882013,
+          41.3688081
+        ]
+      },
+      "properties": {
+        "NOMBRE": "HolaLuz",
+        "WEB": "https://www.holaluz.com/",
+        "DESCRIPCIÓN": "Comercializadora, gestiona instalaciones fotovoltaicas, movilidad eléctrica y gas verde",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Barcelona",
+        "LOCALIDAD": "Barcelona",
+        "DIRECCIÓN": "Passeig de Joan de Borbó, 99-101,",
+        "GEO_1": "Spain Barcelona Barcelona Passeig de Joan de Borbó, 99-101,",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.holaluz.com/trabaja-con-nosotros",
+        "LINKEDIN": "https://www.linkedin.com/company/instituto-tecnl-gico-y-de-energ-as-renovables/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8637139,
+          43.2953291
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ingeteam",
+        "WEB": "https://www.ingeteam.com/",
+        "DESCRIPCIÓN": "Energías renovables, múltiples sectores: eólica, fotovoltaica, hidroeléctrica, H2 verde, entre otras",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Bizkaia",
+        "LOCALIDAD": "Zamudio",
+        "DIRECCIÓN": "Parque Tecnológico de Bizkaia ",
+        "GEO_1": "Spain Bizkaia Zamudio Parque Tecnológico de Bizkaia ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://ingeteam.teamtailor.com/es",
+        "LINKEDIN": "https://www.linkedin.com/company/kalfrisa/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2277713,
+          38.10409
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ingnieria Aplicada",
+        "WEB": "https://ingenieriaaplicada.com/",
+        "DESCRIPCIÓN": "Especialistas en instalaciones fotovoltaicas y sistemas de carga de vehículos eléctricos",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Murcia",
+        "LOCALIDAD": "Lorquí",
+        "DIRECCIÓN": "Pl. Maravillas, 4. P.I. Base 2000",
+        "GEO_1": "Spain Murcia Lorquí Pl. Maravillas, 4. P.I. Base 2000",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://es.linkedin.com/company/redkoopera",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9439871,
+          43.5354027
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Invenergy",
+        "WEB": "https://invenergy.com/es",
+        "DESCRIPCIÓN": "Energías renovables, eólica",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "A Coruña",
+        "LOCALIDAD": "As Somozas",
+        "DIRECCIÓN": "Ampliación Parque Empresarial. Parcelas 3A y 3B",
+        "GEO_1": "Spain A Coruña As Somozas Ampliación Parque Empresarial. Parcelas 3A y 3B",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://es.wwww.invenergy.com/who-we-are/careers",
+        "LINKEDIN": "https://www.linkedin.com/company/libelium",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7233916,
+          37.8995644
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Magtel",
+        "WEB": "https://magtel.es/",
+        "DESCRIPCIÓN": "Compañía especializada en la de soluciones innovadoras: desarrollo integral de proyectos de energía fotovolatica, ingeniería, telecomunicaciones, transformación digital e infraestructuras",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Córdoba",
+        "LOCALIDAD": "Córdoba",
+        "DIRECCIÓN": "P.E. Las Quemadas Gabriel Ramos Bejarano, 114",
+        "GEO_1": "Spain Córdoba Córdoba P.E. Las Quemadas Gabriel Ramos Bejarano, 114",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://magtel.es/trabaja-con-nosotros/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0022465,
+          38.8863701
+        ]
+      },
+      "properties": {
+        "NOMBRE": "MetanoGenia",
+        "WEB": "https://www.metanogenia.com/",
+        "DESCRIPCIÓN": "Empresa especializada en la optimización biotecnológica del proceso de digestión anaerobia y la ingeniería de proceso para la producción de biogás y biometano",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": "Av. Javier Blanco Palenciano, 2 PCTEX",
+        "GEO_1": "Spain Badajoz Badajoz Av. Javier Blanco Palenciano, 2 PCTEX",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/magtel/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5494364,
+          43.0327797
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Norvento",
+        "WEB": "https://www.norvento.com/",
+        "DESCRIPCIÓN": "Energía renovable: diseño y fabricación de equipos tecnológicos y desarrollo de soluciones energétcias a medida",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Lugo",
+        "LOCALIDAD": "Lugo",
+        "DIRECCIÓN": "Edif. CIne – Rúa Ramón Mª Aller Ulloa 23. Pol. As Gándaras",
+        "GEO_1": "Spain Lugo Lugo Edif. CIne – Rúa Ramón Mª Aller Ulloa 23. Pol. As Gándaras",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.norvento.com/carrera-y-talento/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3900546,
+          37.0516792
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Plataforma Solar de Almería (PSA)",
+        "WEB": "https://www.psa.es/es/index.php",
+        "DESCRIPCIÓN": "Centro de investigación, desarrollo y ensayos dedicado a las tecnologías solares de concentración",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Almería",
+        "LOCALIDAD": "Tabernas",
+        "DIRECCIÓN": "Ctra. de Senés km. 4,5",
+        "GEO_1": "Spain Almería Tabernas Ctra. de Senés km. 4,5",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.psa.es/es/empleo.php",
+        "LINKEDIN": "https://www.linkedin.com/company/metanogenia/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6281154,
+          39.6468992
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Power Electronics",
+        "WEB": "https://power-electronics.com/",
+        "DESCRIPCIÓN": "Fabricación de inversores solares y cargadores para almacenamiento y movilidad eléctrica",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Valencia",
+        "LOCALIDAD": "lliria",
+        "DIRECCIÓN": "Ronda del Camp d'Aviación, 4 Polígono Industrial Carrases",
+        "GEO_1": "Spain Valencia lliria Ronda del Camp d'Aviación, 4 Polígono Industrial Carrases",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://jobs.power-electronics.com/?locale=es_ES",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4857762,
+          42.0203449
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Rios Renovables",
+        "WEB": "https://www.riosrenovables.com/",
+        "DESCRIPCIÓN": "Desarrollo de proyectos de energías renovables",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Navarra",
+        "LOCALIDAD": "Fustiñana",
+        "DIRECCIÓN": "Pol. Ind. Santos Justo y Pastor, AR3-S2 Parcela 5-A",
+        "GEO_1": "Spain Navarra Fustiñana Pol. Ind. Santos Justo y Pastor, AR3-S2 Parcela 5-A",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.riosrenovables.com/talento/",
+        "LINKEDIN": "https://www.linkedin.com/company/norventoenerxia/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4449639,
+          41.8173792
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Solarig Global Services",
+        "WEB": "https://solarig.com/",
+        "DESCRIPCIÓN": "Desarrollo de infraestructuras para la transición energética y construcción y operación de proyectos renovables a gran escala",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Soria",
+        "LOCALIDAD": "Garray",
+        "DIRECCIÓN": "Cúpula de la Energía, Parque Empresarial del Medio Ambiente PEMA, Calle Nicolás Alonso Prieto, Nº 1",
+        "GEO_1": "Spain Soria Garray Cúpula de la Energía, Parque Empresarial del Medio Ambiente PEMA, Calle Nicolás Alonso Prieto, Nº 1",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://solarig.com/personas/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8661055,
+          42.3403178
+        ]
+      },
+      "properties": {
+        "NOMBRE": "SOLGALEO",
+        "WEB": "https://www.solgaleo.es/",
+        "DESCRIPCIÓN": "Servicios de eficiencia energética, autoconsumo, gestión de residuos y comercialización de energía renovable",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ourense",
+        "LOCALIDAD": "Ourense",
+        "DIRECCIÓN": "Juan XXIII, 1",
+        "GEO_1": "Spain Ourense Ourense Juan XXIII, 1",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/oliviaenergygroup",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8146528,
+          41.9832839
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Som Energia",
+        "WEB": "https://www.somenergia.coop/es/",
+        "DESCRIPCIÓN": "Cooperativa de energías renovables",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Girona",
+        "LOCALIDAD": "Girona",
+        "DIRECCIÓN": "Carrer del Riu Güell, 68",
+        "GEO_1": "Spain Girona Girona Carrer del Riu Güell, 68",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7204937,
+          41.6582315
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Tecnoaranda",
+        "WEB": "https://www.tecnoaranda.com/",
+        "DESCRIPCIÓN": "Planta de gestión integral de torres eólicas",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Burgos",
+        "LOCALIDAD": "Aranda de Duero,",
+        "DIRECCIÓN": "Calle Premios Envero, 12 Pol. Ind. Prado Marina,,",
+        "GEO_1": "Spain Burgos Aranda de Duero, Calle Premios Envero, 12 Pol. Ind. Prado Marina,,",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.tecnoaranda.com/rrhh-tecnoranda/",
+        "LINKEDIN": "https://www.linkedin.com/company/psaciemat/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4407267,
+          38.7357541
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Tecnovasol",
+        "WEB": "https://tecnovasolenergia.com/",
+        "DESCRIPCIÓN": "Servicio integral en el campo de las energías renovables desde el diseño hasta la puesta en marcha de instalaciones",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Alicante/Alacant",
+        "LOCALIDAD": "Cocentaina",
+        "DIRECCIÓN": "Av. del País Valencià, 143 ",
+        "GEO_1": "Spain Alicante/Alacant Cocentaina Av. del País Valencià, 143 ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/power-electronics/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1584846,
+          40.3628487
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Teruel Solar",
+        "WEB": "https://tersol.es/",
+        "DESCRIPCIÓN": "Empresa especializada en la instalación de sistemas de energía solar fotovoltaica conectados a la red eléctrica en naves industriales y parques solares",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Teruel",
+        "LOCALIDAD": "Teruel",
+        "DIRECCIÓN": "Calle Milan, 1. Polígono La Paz",
+        "GEO_1": "Spain Teruel Teruel Calle Milan, 1. Polígono La Paz",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/rios-renovables",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3650022,
+          39.4695702
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Umbrellaa",
+        "WEB": "https://www.umbrella-e.com/",
+        "DESCRIPCIÓN": "Compañía global de inversión enfocada en sectores  como energía solar, e-mobility y tecnología energética",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Valencia",
+        "LOCALIDAD": "Valencia",
+        "DIRECCIÓN": "Plaza de América, 2",
+        "GEO_1": "Spain Valencia Valencia Plaza de América, 2",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://umbrella-e.com/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/saica-group/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9878427,
+          43.1828396
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Viesgo Distribución",
+        "WEB": "https://www.viesgodistribucion.com/",
+        "DESCRIPCIÓN": "Construcción, operación y mantenimiento de redes eléctricas",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cantabria",
+        "LOCALIDAD": "",
+        "DIRECCIÓN": "",
+        "GEO_1": "Spain Cantabria  ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://es.linkedin.com/company/solarig",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6931753,
+          40.4532738
+        ]
+      },
+      "properties": {
+        "NOMBRE": "X-Elio",
+        "WEB": "https://www.x-elio.com/es/",
+        "DESCRIPCIÓN": "Acuerdos de PPA (contratos de compraventa a largo plazo de energía renovable) para empresas",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Calle del Poeta Joan Maragall, 1",
+        "GEO_1": "Spain Madrid Madrid Calle del Poeta Joan Maragall, 1",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.x-elio.com/es/trabaja-con-nosotros/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4810937,
+          38.6987066
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Eiffage Energía Sistemas (Eiffage Energía S.L.U.)",
+        "WEB": "Eiffage Energía Sistemas",
+        "DESCRIPCIÓN": "Gran corporación de infraestructuras especializada en la construcción y mantenimiento de plantas de energía solar fotovoltaica, eólica, eficiencia energética frigorífica e instalaciones eléctricas sostenibles de gran envergadura tanto para la industria como para el sector público.",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Alicante",
+        "LOCALIDAD": "Alcoy/alcoi",
+        "DIRECCIÓN": "Avda. de la Antigua Peseta, Parcela 79.  Polígono Industrial Las Atalayas, ",
+        "GEO_1": "Spain Alicante Alcoy/alcoi Avda. de la Antigua Peseta, Parcela 79.  Polígono Industrial Las Atalayas, ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://eiffageenergiasistemas.ofertas-trabajo.infojobs.net/ofertas",
+        "LINKEDIN": "https://www.linkedin.com/company/somenergia",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.9313459,
+          40.207246
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Biomasa Forestal Castellana S.L",
+        "WEB": "https://www.forestalcastellana.com",
+        "DESCRIPCIÓN": "Somos una empresa especializada en la producción, gestión y venta de biomasa en todas sus variantes. Contamos con todos los medios técnicos necesarios para hacer un aprovechamiento total de cualquier producto forestal y agrícola cerrando el ciclo completo de producción desde el monte hasta el cliente.",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ávila",
+        "LOCALIDAD": "Mombeltrán",
+        "DIRECCIÓN": "Carretera CL-501, Km 59",
+        "GEO_1": "Spain Ávila Mombeltrán Carretera CL-501, Km 59",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "info@forestalcastellana.com",
+        "LINKEDIN": "https://www.linkedin.com/company/syngenta/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8569071,
+          38.9781254
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Res Energy Global Services S.L.U",
+        "WEB": "https://www.res-group.com/es/",
+        "DESCRIPCIÓN": "Vivimos nuestra misión, celebramos a las personas que la hacen realidad y transformamos la forma en que el mundo produce y consume energía.",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cáceres",
+        "LOCALIDAD": "ALBACETE",
+        "DIRECCIÓN": "Paseo de la Innovación 3 02006 Albacet. Parque Científico y Tecnológico",
+        "GEO_1": "Spain Cáceres ALBACETE Paseo de la Innovación 3 02006 Albacet. Parque Científico y Tecnológico",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/tajealab",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6768442,
+          40.6630718
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ONYXSOLAR",
+        "WEB": "https://onyxsolar.es",
+        "DESCRIPCIÓN": "Con más de 500 proyectos en 60 países, Onyx Solar es el líder global en Integración Fotovoltaica en Edificios (BIPV). Suministramos nuestro innovador vidrio fotovoltaico a empresas como:\nApple, Coca Cola, Hewlett Packard, Microsoft, Pfizer, McDonald´s, Heineken Samsung, Novartis, ING\n,Pepsi",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ávila",
+        "LOCALIDAD": "Ávila",
+        "DIRECCIÓN": "Calle Río Tera, 17, 05004 Ávila",
+        "GEO_1": "Spain Ávila Ávila Calle Río Tera, 17, 05004 Ávila",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://onyxsolar.es/sobre-onyx/contacto",
+        "LINKEDIN": "https://es.linkedin.com/company/talher-s-a-",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6498745,
+          42.4265054
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Conversun",
+        "WEB": "https://coversun.es/",
+        "DESCRIPCIÓN": "Planificación y ejecución de proyectos fotovoltaics",
+        "SECTOR": "Energías renovables",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Pontevedra",
+        "DIRECCIÓN": "C/ Rosalía de Castro, 37",
+        "GEO_1": "Spain Pontevedra Pontevedra C/ Rosalía de Castro, 37",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://coversun.es/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/fundaci%C3%B3n-foresta/posts/?feedView=all",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.7848028,
+          42.1368404
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ECOFOREST",
+        "WEB": "https://ecoforest.com/es/",
+        "DESCRIPCIÓN": "Aerotermia Ecoforest\n\n Calefacción en invierno\n Refrigeración en verano\n Agua caliente sanitaria",
+        "SECTOR": "Energías renovables",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "NIGRAN",
+        "DIRECCIÓN": "Parque Empresarial Porto do Molle, Rúa das Pontes, 25",
+        "GEO_1": "Spain Pontevedra NIGRAN Parque Empresarial Porto do Molle, Rúa das Pontes, 25",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "SI",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6906572,
+          40.4633434
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ence",
+        "WEB": "www.ence.es",
+        "DESCRIPCIÓN": "Fabricación de celulosa de eucalipto, la producción de energía renovable mediante biomasa agroforestal y la gestión forestal",
+        "SECTOR": "Energías renovables",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Rúa Estébanez Claderón 3-5, 2ª 28020",
+        "GEO_1": "Spain Madrid Madrid Rúa Estébanez Claderón 3-5, 2ª 28020",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "Envía tu curriculum",
+        "LINKEDIN": "Ence- Energía y celulosa",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0939671,
+          42.6596447
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Evymar",
+        "WEB": "https://www.evymar.es/noticias.html",
+        "DESCRIPCIÓN": "La actividad se centra en la compra de chatarra metálica proveniente de industrias, empresas, e incluso particulares que desean vender materiales. Además de metales separados, adquirimos objetos y componentes que contienen dichos metales. Reciclaje de chatarra.",
+        "SECTOR": "Energías renovables",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Lalin",
+        "DIRECCIÓN": "Av. de Rodeiro, km 2,6.",
+        "GEO_1": "Spain Pontevedra Lalin Av. de Rodeiro, km 2,6.",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "evymar99@gmail.com",
+        "LINKEDIN": "no tiene",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6821086,
+          40.4384811
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Navantia Seanergies",
+        "WEB": "https://navantiaseanergies.com/",
+        "DESCRIPCIÓN": "Trabaja en la transición energética marina , fusionando la innovación en energía eólica marina y hidrógeno verde.",
+        "SECTOR": "Energías renovables",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "MADRID",
+        "DIRECCIÓN": "C/ Velázquez 132 28006",
+        "GEO_1": "Spain Madrid MADRID C/ Velázquez 132 28006",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://navantiaseanergies.com/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/navantia-seanergies/home/",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Energías renovables"
+      }
+    }
+  ]
+}

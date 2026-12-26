@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "name": "Urbanismo y movilidad sostenible",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1898119,
+          43.0518296
+        ]
+      },
+      "properties": {
+        "NOMBRE": "CAF",
+        "WEB": "https://www.cafmobility.com/",
+        "DESCRIPCIÓN": "Sistemas de transporte integrales de movilidad sostenible",
+        "SECTOR": "Urbanismo y movilidad sostenible",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Gipuzkoa",
+        "LOCALIDAD": "Beasain",
+        "DIRECCIÓN": "Calle José Miguel Iturrioz, 26",
+        "GEO_1": "Spain Gipuzkoa Beasain Calle José Miguel Iturrioz, 26",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.cafmobility.com/talento/",
+        "LINKEDIN": "https://www.linkedin.com/company/recso-reciclados-sostenibles/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Urbanismo y movilidad sostenible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4252478,
+          28.1198085
+        ]
+      },
+      "properties": {
+        "NOMBRE": "GESTUR CANARIAS",
+        "WEB": "https://gesturcanarias.es/",
+        "DESCRIPCIÓN": "Gestur Canarias en una referencia en el plano urbanístico pero también en el medioambiental, continuando con su trayectoria más reconocida pero incorporando a la vez bajo sus siglas la gestión de las subvenciones y de los proyectos  más ambiciosos del Gobierno de Canarias como son: Oficinas Verdes de Canarias, Subvención de Autoconsumo, Oficinas de Energía de Canarias, Agenda 2030 y la subvención a la movilidad eléctrica MOVES III.\nPor acuerdo del Gobierno de Canarias del 1 de abril de 2019, se le reconoce expresamente la condición de medio propio personificado (MPP) de la Comunidad Autónoma de Canarias y de sus entidades públicas vinculadas o dependientes.",
+        "SECTOR": "Urbanismo y movilidad sostenible",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Las Palmas",
+        "LOCALIDAD": "Las Palmas de Gran Canaria",
+        "DIRECCIÓN": "Calle León y Castillo, 226",
+        "GEO_1": "Spain Las Palmas Las Palmas de Gran Canaria Calle León y Castillo, 226",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://gesturcanarias.es/empleo/",
+        "LINKEDIN": "https://www.linkedin.com/company/fundabem-verde/home/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Urbanismo y movilidad sostenible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6530363,
+          40.4448825
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Valoriza",
+        "WEB": "https://valorizasm.com/es",
+        "DESCRIPCIÓN": "Empresa enfocada a ofrecer servicios medioambientales centrados en el desarrollo medioambiental de la empresa y su entorno. ",
+        "SECTOR": "Urbanismo y movilidad sostenible",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Calle Condesa de Venadito",
+        "GEO_1": "Spain Madrid Madrid Calle Condesa de Venadito",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://valorizasm.com/es/valorizat/trabaja-con-nosotros",
+        "LINKEDIN": "https://www.linkedin.com/in/foresa-forestaci%C3%B3n-y-repoblaci%C3%B3n-s-a-a21565306",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Urbanismo y movilidad sostenible"
+      }
+    }
+  ]
+}

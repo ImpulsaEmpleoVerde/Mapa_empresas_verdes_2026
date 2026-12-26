@@ -1,0 +1,357 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ingeniería y Consultoría",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1681495,
+          41.3878411
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Anthesis",
+        "WEB": "https://www.anthesisgroup.com/es/",
+        "DESCRIPCIÓN": "Consultora para diseñar soluciones en sostenibilidad ",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Barcelona",
+        "LOCALIDAD": "Barcelona",
+        "DIRECCIÓN": "Rambla Catalunya, 6",
+        "GEO_1": "Spain Barcelona Barcelona Rambla Catalunya, 6",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.anthesisgroup.com/es/talento/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5820196,
+          40.4484258
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Applus",
+        "WEB": "https://www.applus.com/global/es/",
+        "DESCRIPCIÓN": "Referente en el sector de inspección, ensayos y certificación",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Calle Campezo, 1 Parque Empresarial Las Mercedes",
+        "GEO_1": "Spain Madrid Madrid Calle Campezo, 1 Parque Empresarial Las Mercedes",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.applus.com/global/es/careers",
+        "LINKEDIN": "https://www.linkedin.com/company/wsp-spain/",
+        "AÑO": "",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1200046,
+          36.6963391
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ecoherencia",
+        "WEB": "https://www.ecoherencia.es/",
+        "DESCRIPCIÓN": "Cooperativa centrada en la educación ambiental y la formación",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cádiz",
+        "LOCALIDAD": "Jerez de la Frontera",
+        "DIRECCIÓN": "",
+        "GEO_1": "Spain Cádiz Jerez de la Frontera ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.ecoherencia.es/contacta/",
+        "LINKEDIN": "https://www.linkedin.com/company/x-elio/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0045741,
+          37.4077338
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Isotrol",
+        "WEB": "https://www.isotrol.com/es",
+        "DESCRIPCIÓN": "Desarrollo de software para energías renovables",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Sevilla",
+        "LOCALIDAD": "Sevilla",
+        "DIRECCIÓN": "Calle Isaac Newton, 3, Edif Bluenet",
+        "GEO_1": "Spain Sevilla Sevilla Calle Isaac Newton, 3, Edif Bluenet",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.isotrol.com/es/careers",
+        "LINKEDIN": "https://www.linkedin.com/company/gesturcanarias/posts/?feedView=all",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9844589,
+          37.3890924
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ITER",
+        "WEB": "https://www.iter.es/",
+        "DESCRIPCIÓN": "Impulsado por el Cabildo Insular de Tenerife, promoción del desarrollo sostenible y la innovación en la isla de Tenerife",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Santa Cruz de Tenerife",
+        "LOCALIDAD": "Granadilla",
+        "DIRECCIÓN": "C. Isaac Newton, 3, Edif Bluenet, 41092 Sevilla",
+        "GEO_1": "Spain Santa Cruz de Tenerife Granadilla C. Isaac Newton, 3, Edif Bluenet, 41092 Sevilla",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8886697,
+          41.6685167
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Libelum",
+        "WEB": "https://www.libelium.com/es/",
+        "DESCRIPCIÓN": "Soluciones tecnológicas y proyectos de IoT a medida para mejorar industrias, empresas y ciudades inteligentes",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Zaragoza",
+        "LOCALIDAD": "Zaragoza",
+        "DIRECCIÓN": "Avda. María Zambrano 31",
+        "GEO_1": "Spain Zaragoza Zaragoza Avda. María Zambrano 31",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.libelium.com/es/company/teaming/",
+        "LINKEDIN": "https://www.linkedin.com/company/valorizasm?originalSubdomain=es",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8574797,
+          38.9772263
+        ]
+      },
+      "properties": {
+        "NOMBRE": "PCTCLM – Parque Científico y Tecnológico",
+        "WEB": "https://pctclm.com/",
+        "DESCRIPCIÓN": "Espacio de formación y emprendimiento",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Albacete",
+        "LOCALIDAD": "Albacete",
+        "DIRECCIÓN": "Paseo de la Innovación 1",
+        "GEO_1": "Spain Albacete Albacete Paseo de la Innovación 1",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/erumgroup/?originalSubdomain=es",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2518467,
+          28.4636296
+        ]
+      },
+      "properties": {
+        "NOMBRE": "TAJELAB",
+        "WEB": "https://www.tajealab.com/",
+        "DESCRIPCIÓN": "Productos y servicios enfocados a la ruralidad del siglo XXI. Laboratorio comprometido con la innovación y sostenibilidad",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Santa Cruz de Tenerife",
+        "LOCALIDAD": "",
+        "DIRECCIÓN": "",
+        "GEO_1": "Spain Santa Cruz de Tenerife  ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/gestion-y-planeamiento-territorial-y-medioambiental-s.a./posts/?feedView=all",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6640387,
+          40.4875159
+        ]
+      },
+      "properties": {
+        "NOMBRE": "TALHER",
+        "WEB": "https://www.talher.com/",
+        "DESCRIPCIÓN": "Servicios ambientales y de sostenibilidad presentes en todo el estado, englobada dentro del grupo Clece",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Avenida de Manoteras, 46 bis Módulo D",
+        "GEO_1": "Spain Madrid Madrid Avenida de Manoteras, 46 bis Módulo D",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://canaldeempleo.es/TALHER",
+        "LINKEDIN": "https://www.linkedin.com/company/eiffageenergiasistemas/?originalSubdomain=es",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6267362,
+          40.440336
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Tragsa",
+        "WEB": "https://www.tragsa.es/es/Paginas/default.aspx",
+        "DESCRIPCIÓN": "​​​Desarrollo rural y la conservación del medio ambiente son sus principales actividades",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid",
+        "DIRECCIÓN": "Calle de Valentín Beato, 6",
+        "GEO_1": "Spain Madrid Madrid Calle de Valentín Beato, 6",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.tragsa.es/es/equipo-humano/profesionales/Paginas/default.aspx",
+        "LINKEDIN": "https://www.linkedin.com/company/forestal-castellana/home/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8685181,
+          43.4537932
+        ]
+      },
+      "properties": {
+        "NOMBRE": "WSP",
+        "WEB": "https://www.wsp.com/es-es/",
+        "DESCRIPCIÓN": "Empresas de servicios profesionale: ingeniería, ciencia y asesoramiento",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cantabria",
+        "LOCALIDAD": "Santander",
+        "DIRECCIÓN": "Calle  Albert Einstein, 6",
+        "GEO_1": "Spain Cantabria Santander Calle  Albert Einstein, 6",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.wsp.com/es-es/carreras/oportunidades-de-empleo?country=ES",
+        "LINKEDIN": "https://www.linkedin.com/company/chquimica?originalSubdomain=es",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.7494934,
+          42.2231462
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ESGAM",
+        "WEB": "https://esgam.com",
+        "DESCRIPCIÓN": "Servicios de consultoría en gestión y asesoría ambiental",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "VIGO ",
+        "DIRECCIÓN": "Apartado Postal 2009  36208",
+        "GEO_1": "Spain Pontevedra VIGO  Apartado Postal 2009  36208",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "NO",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9840243,
+          38.876086
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Innogestiona Ambiental ",
+        "WEB": "https://innogestiona.es/",
+        "DESCRIPCIÓN": "Consultora ambiental que, además de ingeniería, desarrolla proyectos de participación ciudadana, sensibilización, divulgación científica y organización de eventos sostenibles.",
+        "SECTOR": "Ingeniería y Consultoría",
+        "PAIS": "",
+        "PROVINCIA": "Badajoz",
+        "LOCALIDAD": "Badajoz",
+        "DIRECCIÓN": " Calle Santarén, 4, 06011",
+        "GEO_1": "Spain Badajoz Badajoz  Calle Santarén, 4, 06011",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://innogestiona.es/",
+        "LINKEDIN": "https://es.linkedin.com/company/innogestiona",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Ingeniería y Consultoría "
+      }
+    }
+  ]
+}

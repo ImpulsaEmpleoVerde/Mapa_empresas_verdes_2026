@@ -1,0 +1,465 @@
+{
+  "type": "FeatureCollection",
+  "name": "Economía circular",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0123276,
+          43.3102039
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Emaus",
+        "WEB": "https://www.emaus.com/es",
+        "DESCRIPCIÓN": "Empresa de inserción en el ámbito de la economía circular",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Gipuzkoa",
+        "LOCALIDAD": "",
+        "DIRECCIÓN": "Arriola pasealekua, 15",
+        "GEO_1": "Spain Gipuzkoa  Arriola pasealekua, 15",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.emaus.com/es/conocenos/trabaja-con-nosotrasos?_gl=1*1swm6s4*_up*MQ..*_ga*MTEwOTc3MTI2OC4xNzk0MjQ5OTk0*_ga_W31N8WE9W1*czE3OTQyNDk5OTMkbzEkZzAkdDE3OTQyNDk5OTMkajYwJGwwJGgw",
+        "LINKEDIN": "https://www.linkedin.com/company/cegasa-energy/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9039999,
+          41.6703343
+        ]
+      },
+      "properties": {
+        "NOMBRE": "GestCompost",
+        "WEB": "https://gestcompost.com/",
+        "DESCRIPCIÓN": "Tratamiento y valorización de residuos orgánicos y biodegradables no peligrosos de diversa tipología: agroalimentarios, urbanos, industriales, agrícolas",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Zaragoza",
+        "LOCALIDAD": "Zaragoza",
+        "DIRECCIÓN": "Avda. Ranillas, Edif. 1B",
+        "GEO_1": "Spain Zaragoza Zaragoza Avda. Ranillas, Edif. 1B",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://es.linkedin.com/company/cnh2",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7778069,
+          41.6494111
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Kalfrisa",
+        "WEB": "https://www.kalfrisa.com/",
+        "DESCRIPCIÓN": "Grupo tecnológico especializado en recuperación de calor, tratamiento de emisiones y valorización de residuos",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Zaragoza",
+        "LOCALIDAD": "Zaragoza",
+        "DIRECCIÓN": "Polígono Maplica Calle D, número 65",
+        "GEO_1": "Spain Zaragoza Zaragoza Polígono Maplica Calle D, número 65",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.kalfrisa.com/trabaja-con-nosotros",
+        "LINKEDIN": "https://www.linkedin.com/company/cogersaasturias/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9487368,
+          43.2723116
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Koopera",
+        "WEB": "https://www.koopera.org/",
+        "DESCRIPCIÓN": "Empresa de inserción del sector textil",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Bizkaia",
+        "LOCALIDAD": "Deusto",
+        "DIRECCIÓN": "Enekuri Artxanda Errepidea, 5",
+        "GEO_1": "Spain Bizkaia Deusto Enekuri Artxanda Errepidea, 5",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.koopera.org/que-hacemos/empleo-e-inclusion/",
+        "LINKEDIN": "https://www.linkedin.com/company/coversun-solutions",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2602974,
+          36.4989085
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Olivia Energy Group ",
+        "WEB": "https://oliviaenergygroup.com/",
+        "DESCRIPCIÓN": "Grupo empresarial, líder en el sector energético, comprometido con el medio ambiente, la sostenibilidad y los principios de la economía circular",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cádiz",
+        "LOCALIDAD": "Cádiz",
+        "DIRECCIÓN": "Calle Irlanda S/N, Recinto Interior Zona Franca",
+        "GEO_1": "Spain Cádiz Cádiz Calle Irlanda S/N, Recinto Interior Zona Franca",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/centre-ciencia-tecnologia-forestal-catalunya",
+        "AÑO": "2025",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8710165,
+          41.670315
+        ]
+      },
+      "properties": {
+        "NOMBRE": "SAICA",
+        "WEB": "https://www.saica.com/es/",
+        "DESCRIPCIÓN": "Soluciones sostenibles para la fabricación de papel y embalaje, así como para la gestión y valorización de residuos",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Zaragoza",
+        "LOCALIDAD": "Zaragoza",
+        "DIRECCIÓN": "Av. de San Juan de la Peña, 144",
+        "GEO_1": "Spain Zaragoza Zaragoza Av. de San Juan de la Peña, 144",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.saica.com/es/vacantes/",
+        "LINKEDIN": "https://www.linkedin.com/company/ecoherencia-sca",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2258416,
+          43.3115334
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Textil Santanderina",
+        "WEB": "https://textilsantanderina.com/",
+        "DESCRIPCIÓN": "Economía circular en la producción textil: reciclaje, valorización de residuos y trazabilidad",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cantabria",
+        "LOCALIDAD": "Cabezón de la Sal",
+        "DIRECCIÓN": "N-634, km 43 ",
+        "GEO_1": "Spain Cantabria Cabezón de la Sal N-634, km 43 ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "https://www.linkedin.com/company/ecomanagement-technology-ecomt/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.863881,
+          42.3357893
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Valtalia",
+        "WEB": "https://valtalia.com/web/",
+        "DESCRIPCIÓN": "Gestor Medioambiental Integral, abarca: construcción,  gestión y mantenimiento de instalaciones de tratamiento de residuos sólidos en todas las etapas del ciclo de gestión de los residuos, urbanos e industriales",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ourense",
+        "LOCALIDAD": "",
+        "DIRECCIÓN": "",
+        "GEO_1": "Spain Ourense  ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_PRECISION",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4810937,
+          38.6987066
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Grupo Erum (Plásticos Erum S.A.)",
+        "WEB": "Erum Group.",
+        "DESCRIPCIÓN": "Multinacional de origen alcoyano líder global en gestión ambiental y economía circular. Está especializada en el ecodiseño, la fabricación de productos plásticos sostenibles a partir de materiales 100% reciclados y la gestión integral de residuos plásticos a través de su programa mundial \"RTS\" (Return to Source), logrando reintroducir millones de perchas y plásticos técnicos en la cadena de suministro de grandes corporaciones de moda y automoción.",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Alicante",
+        "LOCALIDAD": "Alcoi",
+        "DIRECCIÓN": "Calle Vicente Verdú, 4",
+        "GEO_1": "Spain Alicante Alcoi Calle Vicente Verdú, 4",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://erumgroup.com/contacto/",
+        "LINKEDIN": "https://www.linkedin.com/company/eiffageenergiasistemas",
+        "AÑO": "2025",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.419159,
+          28.1121591
+        ]
+      },
+      "properties": {
+        "NOMBRE": "GESPLAN",
+        "WEB": "https://www.gesplan.es/",
+        "DESCRIPCIÓN": "Empresa especializada en labores de planificación, gestión y ejecución de proyectos relacionados con el territorio y el medioambiente, la sostenibilidad, el cambio climático,  la economía circular  y el bienestar animal, entre otros ámbitos.\nDesde 1991 trabaja como herramienta técnica al servicio de las administraciones públicas",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Las Palmas",
+        "LOCALIDAD": "Las Palmas de Gran Canaria",
+        "DIRECCIÓN": "Calle León y Castillo 54",
+        "GEO_1": "Spain Las Palmas Las Palmas de Gran Canaria Calle León y Castillo 54",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.gesplan.es/trabaja-en-gesplan/",
+        "LINKEDIN": "https://www.linkedin.com/company/batuzgizartefundazioa/",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5937606,
+          38.6116247
+        ]
+      },
+      "properties": {
+        "NOMBRE": "ACTECO (Acteco, Productos y Servicios S.L.)",
+        "WEB": "https://www.acteco.es/",
+        "DESCRIPCIÓN": "Empresa líder en el sector medioambiental dedicada a la gestión integral, recuperación y valorización de residuos industriales peligrosos y no peligrosos. Es especialista en economía circular, encargándose del tratamiento y reciclado avanzado de plásticos y materiales para reintroducirlos como recursos en el mercado, ayudando a las industrias a alcanzar el objetivo de \"Residuo Cero\".",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Alicante",
+        "LOCALIDAD": "IBI",
+        "DIRECCIÓN": "Calle Sevilla, 25, Polígono Industrial Industrial Ciudad del Juguete, 03440 Ibi, Alicante, España.",
+        "GEO_1": "Spain Alicante IBI Calle Sevilla, 25, Polígono Industrial Industrial Ciudad del Juguete, 03440 Ibi, Alicante, España.",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://www.acteco.es/trabaja-con-nosotros/",
+        "LINKEDIN": "https://www.linkedin.com/company/energeticacoop",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6892056,
+          40.7925337
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Fundabem Verde",
+        "WEB": "https://fundabemverde.es/",
+        "DESCRIPCIÓN": "El año 2000 se constituyó FUNDABEM VERDE para cubrir necesidades de formación y oportunidades de desarrollo de vida autónoma e independiente de personas con discapacidad de la provincia de Ávila.\nReconocida por la JCYL, tiene un fuerte compromiso social para facilitar el ejercicio de derechos y deberes de las personas con discapacidad y sus familias, que desarrolla mediante un equipo cualificado que trabaja en red y utilizando la planificación centrada en la persona.",
+        "SECTOR": "Economía circular",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Ávila",
+        "LOCALIDAD": "Mingorría",
+        "DIRECCIÓN": "Caserío de Olalla",
+        "GEO_1": "Spain Ávila Mingorría Caserío de Olalla",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "comunicacion@fundabem.es",
+        "LINKEDIN": "https://www.linkedin.com/company/grupo-empresarial-enhol",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9722453,
+          37.3829924
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Ecoembes",
+        "WEB": "https://www.ecoembes.com/es",
+        "DESCRIPCIÓN": "Somos una organización sin ánimo de lucro que impulsa la transición hacia la economía circular en el ámbito de los envases domésticos y, desde 2024, también comerciales e industriales. Acompañamos a las empresas en el cumplimiento de la Responsabilidad Ampliada del Productor (RAP) y trabajamos en colaboración con la administración pública y la ciudadanía para promover la reducción, la reutilización y el reciclaje.",
+        "SECTOR": "Economía circular",
+        "PAIS": "",
+        "PROVINCIA": "Sevilla",
+        "LOCALIDAD": "Sevilla",
+        "DIRECCIÓN": "Avenida Eduardo Dato, 69, 41005 ",
+        "GEO_1": "Spain Sevilla Sevilla Avenida Eduardo Dato, 69, 41005 ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://ecoembesempleo.es/trabaja-con-nosotros-ecoembes/",
+        "LINKEDIN": "https://es.linkedin.com/company/ecoembes",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6881209,
+          40.4672056
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Urbaser",
+        "WEB": "urbaser.com",
+        "DESCRIPCIÓN": "Sector: Gestión medioambiental, reciclaje y economía circular.\nUbicación de su sede: Madrid.\nActividad: Recogida y tratamiento de residuos, limpieza urbana y recuperación de recursos.",
+        "SECTOR": "Economía circular",
+        "PAIS": "",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid ",
+        "DIRECCIÓN": "C. de Agustín de Foxá, 4, Chamartín 28036",
+        "GEO_1": "Spain Madrid Madrid  C. de Agustín de Foxá, 4, Chamartín 28036",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "",
+        "LINKEDIN": "",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4920188,
+          43.3281101
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Fundación Paideia Galiza",
+        "WEB": "Insertega – Página oficial",
+        "DESCRIPCIÓN": "Insertega es una empresa gallega dedicada a la recogida, clasificación, reutilización y reciclaje de residuos textiles. Su actividad promueve la economía circular, la reducción de residuos y la protección del medioambiente, dando una segunda vida a prendas y materiales textiles. Además, contribuye a la creación de empleo y al desarrollo de iniciativas de inserción sociolaboral.",
+        "SECTOR": "Economía circular",
+        "PAIS": "",
+        "PROVINCIA": "La Coruña",
+        "LOCALIDAD": "Arteixo.",
+        "DIRECCIÓN": "Polígono de Sabón, Avenida da Praia, 110",
+        "GEO_1": "Spain La Coruña Arteixo. Polígono de Sabón, Avenida da Praia, 110",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "info@insertega.org",
+        "LINKEDIN": "Insertega Reciclaje Textil – LinkedIn",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1545994,
+          42.6771517
+        ]
+      },
+      "properties": {
+        "NOMBRE": "SERTEGO - LALÍN",
+        "WEB": "https://www.urbaser.com/soluciones-industriales/",
+        "DESCRIPCIÓN": " Ofrecen soluciones medioambientales para el sector industrial. \n",
+        "SECTOR": "Economía circular",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Lalín",
+        "DIRECCIÓN": "Pol. Ind. Lalín 2000, calle F, parcela 5,, 36500",
+        "GEO_1": "Spain Pontevedra Lalín Pol. Ind. Lalín 2000, calle F, parcela 5,, 36500",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": " sertegonoroeste@sertego.com",
+        "LINKEDIN": "https://es.linkedin.com/company/sertegocatalunya",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0939671,
+          42.6596447
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Green Ambiental, S.L.",
+        "WEB": " greenambiental.es/",
+        "DESCRIPCIÓN": "es una empresa dedicada a la recogida, transporte y gestión de residuos no peligrosos, así como a la recogida de aceites usados, almacenaje y fabricación de contenedores.",
+        "SECTOR": "Economía circular",
+        "PAIS": "",
+        "PROVINCIA": "Pontevedra",
+        "LOCALIDAD": "Lalín",
+        "DIRECCIÓN": "Ctra. Lalín-Rodeiro, s/n",
+        "GEO_1": "Spain Pontevedra Lalín Ctra. Lalín-Rodeiro, s/n",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "greenambientalga@gmail.com",
+        "LINKEDIN": "no tiene",
+        "AÑO": "2026_ED5",
+        "PRECISION_GEO": "GEOMETRIC_CENTER",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Economía circular"
+      }
+    }
+  ]
+}

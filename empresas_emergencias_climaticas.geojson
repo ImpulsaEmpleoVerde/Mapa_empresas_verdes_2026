@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "name": "Emergencias climáticas",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6685505,
+          40.4142409
+        ]
+      },
+      "properties": {
+        "NOMBRE": "GREENPEACE",
+        "WEB": "https://es.greenpeace.org/es/",
+        "DESCRIPCIÓN": "Organización ecologista y pacifista internacional, económica y políticamente independiente, que no acepta donaciones ni presiones de gobiernos, partidos políticos o empresas.\nGreenpeace utiliza la acción directa no violenta para atraer la atención pública hacia los problemas globales del medio ambiente e impulsar las soluciones necesarias para tener un futuro verde y en paz.",
+        "SECTOR": "Emergencias climáticas",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Madrid",
+        "LOCALIDAD": "Madrid, España",
+        "DIRECCIÓN": "Calle de Valores 1 Retiro, ",
+        "GEO_1": "Spain Madrid Madrid, España Calle de Valores 1 Retiro, ",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "https://es.greenpeace.org/es/quienes-somos/trabaja-con-nosotros/",
+        "LINKEDIN": "",
+        "AÑO": "2025",
+        "PRECISION_GEO": "ROOFTOP",
+        "ESTADO_GEO": "OK",
+        "SECTOR_ORIGINAL": "Emergencias climáticas"
+      }
+    }
+  ]
+}

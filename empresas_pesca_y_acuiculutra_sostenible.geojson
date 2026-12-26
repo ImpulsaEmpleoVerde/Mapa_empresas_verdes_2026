@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pesca y acuiculutra sostenible",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8656771,
+          37.7132719
+        ]
+      },
+      "properties": {
+        "NOMBRE": "Agroservicamp",
+        "WEB": "www.agroservicamp.com",
+        "DESCRIPCIÓN": "Empresa dedicada a semilla, planta ion y conservación del cereal en Cordoba",
+        "SECTOR": "Pesca y acuiculutra sostenible",
+        "PAIS": "SPAIN",
+        "PROVINCIA": "Cordoba",
+        "LOCALIDAD": "Aldea quintana",
+        "DIRECCIÓN": "Carretera de la victoria, 20, 14191 Aldea Quintana, Córdoba",
+        "GEO_1": "Spain Cordoba Aldea quintana Carretera de la victoria, 20, 14191 Aldea Quintana, Córdoba",
+        "ENLACE A PARTADO TRABAJA CON NOSTROS/AS": "Info@agroservicamp.com",
+        "LINKEDIN": "https://www.linkedin.com/company/prezero-espa%C3%B1a/",
+        "AÑO": "2026_ED4",
+        "PRECISION_GEO": "APPROXIMATE",
+        "ESTADO_GEO": "REVISAR_COINCIDENCIA_PARCIAL",
+        "SECTOR_ORIGINAL": "Pesca y acuiculutra sostenible"
+      }
+    }
+  ]
+}
